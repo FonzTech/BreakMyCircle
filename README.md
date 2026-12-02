@@ -2,6 +2,10 @@
 
 Puzzle Bobble-like game for PC and Mobile. Currently in development. This project is written as a showcase of my capabilities as a C++ game developer.
 
+## Live Web Demo
+
+<https://fonztech.github.io/BreakMyCircle/>
+
 ## Website
 
 <https://breakmycircle.alfonsopauciello.com/>
